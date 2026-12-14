@@ -201,7 +201,8 @@ for week in range(4):
         polls.append({
             "poll_id": poll_id,
             "club_id": CLUB_ID,
-            "team_id": team_id,
+
+"team_id": team_id, "event_id": event_id,
             "created_by": coach["member_id"],
             "question": "Can you attend the next team session?",
             "options": ["Yes", "No", "Not sure"],

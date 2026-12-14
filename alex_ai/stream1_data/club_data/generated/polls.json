@@ -3,6 +3,7 @@
         "poll_id": "poll_001_01",
         "club_id": "club_demo_001",
         "team_id": "team_001",
+        "event_id": "event_001_002",
         "created_by": "coach_001",
         "question": "Can you attend the next team session?",
         "options": [
@@ -16,6 +17,7 @@
         "poll_id": "poll_002_01",
         "club_id": "club_demo_001",
         "team_id": "team_002",
+        "event_id": "event_002_002",
         "created_by": "coach_002",
         "question": "Can you attend the next team session?",
         "options": [
@@ -29,6 +31,7 @@
         "poll_id": "poll_001_02",
         "club_id": "club_demo_001",
         "team_id": "team_001",
+        "event_id": "event_001_004",
         "created_by": "coach_001",
         "question": "Can you attend the next team session?",
         "options": [
@@ -42,6 +45,7 @@
         "poll_id": "poll_002_02",
         "club_id": "club_demo_001",
         "team_id": "team_002",
+        "event_id": "event_002_004",
         "created_by": "coach_002",
         "question": "Can you attend the next team session?",
         "options": [
@@ -55,6 +59,7 @@
         "poll_id": "poll_001_03",
         "club_id": "club_demo_001",
         "team_id": "team_001",
+        "event_id": "event_001_006",
         "created_by": "coach_001",
         "question": "Can you attend the next team session?",
         "options": [
@@ -68,6 +73,7 @@
         "poll_id": "poll_002_03",
         "club_id": "club_demo_001",
         "team_id": "team_002",
+        "event_id": "event_002_006",
         "created_by": "coach_002",
         "question": "Can you attend the next team session?",
         "options": [
@@ -81,6 +87,7 @@
         "poll_id": "poll_001_04",
         "club_id": "club_demo_001",
         "team_id": "team_001",
+        "event_id": "event_001_008",
         "created_by": "coach_001",
         "question": "Can you attend the next team session?",
         "options": [
@@ -94,6 +101,7 @@
         "poll_id": "poll_002_04",
         "club_id": "club_demo_001",
         "team_id": "team_002",
+        "event_id": "event_002_008",
         "created_by": "coach_002",
         "question": "Can you attend the next team session?",
         "options": [
