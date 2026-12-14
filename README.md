@@ -1,3 +1,53 @@
+## How to Run – Workstream 1
+
+### Requirements
+- Python 3
+- VS Code or terminal
+
+### Generate Synthetic Club Data
+
+Run from the repository root:
+
+```powershell
+py .\alex_ai\stream1_data\club_data\generate_club_data.py
+```
+
+### Validate the Dataset
+
+```powershell
+py .\alex_ai\stream1_data\club_data\validate_club_data.py
+```
+
+### Expected Output
+
+- Teams: 2
+- Members: 30
+- Events: 16
+- Attendance records: 112
+- Announcements: 8
+- Polls: 8
+- Replies: 80
+- Chat messages: 16
+- JSON files: 9
+
+Expected validation result:
+ALL VALIDATION CHECKS PASSED
+
+### Data and Documentation
+
+- [Generated Dataset](alex_ai/stream1_data/club_data/generated/)
+- [Data Visibility](alex_ai/stream1_data/club_data/DATA_VISIBILITY.md)
+
+### Integration Status
+
+The dataset includes reproducible IDs, parent-child
+relationships and event-linked RSVP poll records.
+
+Team-wide ID agreement and integrated API and
+access-control testing are pending confirmation.
+
+All records are fictional and intended for
+development, testing and demonstration.
 SHOT Clubhouse – Synthetic Demo Data Generator
 
 Project Overview
