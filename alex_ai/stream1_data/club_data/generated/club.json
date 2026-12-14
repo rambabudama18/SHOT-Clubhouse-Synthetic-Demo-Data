@@ -1,0 +1,8 @@
+{
+    "club_id": "club_demo_001",
+    "club_name": "SHOT Demo Football Club",
+    "description": "Fictional club dataset for Alex AI demonstration",
+    "data_type": "synthetic",
+    "start_date": "2026-11-09",
+    "duration_weeks": 4
+}

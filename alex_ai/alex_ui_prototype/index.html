@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHOT | Alex AI Coach</title>
+<style>
+:root{--ink:#182321;--muted:#66736e;--green:#28785e;--mint:#e8f3ed;--line:#e3e9e5;--paper:#f5f7f5;--white:#fff;--amber:#94620b;--red:#a43e3e;--shadow:0 12px 32px #1c35200b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#14251f;color:white;padding:18px max(22px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px} .brand{font-size:20px;font-weight:800;letter-spacing:.16em}.brand small{display:block;font-size:10px;letter-spacing:.12em;color:#b9c9c1;font-weight:500}.topright{font-size:12px;color:#c8d8d0}
+main{max-width:1180px;margin:32px auto;padding:0 22px}.intro{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}.eyebrow{color:var(--green);font-weight:750;font-size:11px;letter-spacing:.13em;text-transform:uppercase}h1{font-size:clamp(28px,4vw,38px);line-height:1.1;margin:8px 0}.sub{color:var(--muted);margin:0}.pill{border:1px solid #cbd9d0;color:#38644f;background:#edf5ef;padding:7px 11px;border-radius:999px;font-size:12px;font-weight:650;white-space:nowrap}
+.grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:20px}.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.panel{padding:22px}.panel h2{font-size:17px;margin:0 0 5px}.hint{font-size:13px;color:var(--muted);margin:0 0 18px}.field{display:block;font-size:12px;font-weight:700;margin:16px 0 7px;color:#42534b}select,input{width:100%;border:1px solid #d7e0da;border-radius:10px;padding:12px;background:#fff;color:var(--ink);font:inherit}input:focus,select:focus{outline:2px solid #b9d9c7;border-color:var(--green)}button{border:0;border-radius:10px;padding:11px 15px;font:inherit;font-weight:700;cursor:pointer}.primary{background:var(--green);color:#fff;width:100%;margin-top:16px}.primary:disabled{opacity:.55;cursor:wait}.secondary{background:#edf4ef;color:#285d46}.danger{background:#fff0ef;color:var(--red)}.notice{margin-top:16px;background:#f7f8f7;border-radius:10px;padding:12px;color:var(--muted);font-size:12px}.right{display:flex;flex-direction:column;gap:16px}.empty{min-height:350px;display:grid;place-items:center;text-align:center;padding:28px}.empty .symbol{width:54px;height:54px;border-radius:17px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-size:25px;margin:0 auto 14px}.empty p{max-width:380px;color:var(--muted);margin:7px auto}.answer{padding:22px}.answerhead{display:flex;justify-content:space-between;gap:12px;align-items:center}.status{font-size:11px;border-radius:999px;padding:6px 9px;background:#fff4dc;color:var(--amber);font-weight:800}.answer h2{font-size:20px;margin:12px 0 6px}.answer p{color:#506058;margin:5px 0}.answerbox{background:#f1f7f3;border-left:3px solid var(--green);padding:15px;border-radius:9px;margin:15px 0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.metric{background:#f7f9f7;border:1px solid var(--line);border-radius:11px;padding:13px}.metric b{display:block;font-size:20px}.metric span{font-size:11px;color:var(--muted)}.modes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.card{padding:17px;box-shadow:none}.card .kicker{font-size:10px;color:var(--green);font-weight:800;letter-spacing:.1em}.card h3{font-size:15px;margin:7px 0}.card p{font-size:13px;color:#56645d;margin:5px 0}.card .small{font-size:11px;color:#7b8780}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.actions button{font-size:12px}.sectiontitle{font-size:16px;margin:4px 0 0}.audit{padding:18px 22px}.audit summary{cursor:pointer;font-weight:750}.audit pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;color:#53635a;max-height:220px;overflow:auto}.footer{text-align:center;color:#89948e;font-size:11px;padding:28px 0}.error{color:var(--red);font-size:13px;margin-top:10px;white-space:pre-wrap}.hidden{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.intro{align-items:start;flex-direction:column}.metrics{grid-template-columns:1fr 1fr}.modes{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div class="brand">SHOT <small>CLUBHOUSE · ALEX AI COACH</small></div><div class="topright">COACH DEMO&nbsp; · &nbsp;SYNTHETIC PLAYER DATA</div></header>
+<main>
+<section class="intro"><div><div class="eyebrow">Coaching intelligence prototype</div><h1>Welcome to Alex AI</h1><p class="sub">Explore player development evidence and review coaching recommendations.</p></div><div class="pill" id="apiState">Checking API connection…</div></section>
+<div class="grid">
+<section class="panel"><h2>Ask Alex AI</h2><p class="hint">Choose a fictional player-history scenario and ask a coaching question.</p>
+<label class="field" for="question">Coach question</label><input id="question" value="What should this player work on next?" placeholder="Ask a coaching question…">
+<label class="field" for="scenario">Synthetic history scenario</label><select id="scenario"><option value="steady_growth">Steady growth</option><option value="plateau">Development plateau</option><option value="confidence_drop">Confidence drop</option><option value="missing_reflections">Missing reflections</option></select>
+<button class="primary" id="askBtn" onclick="askAlex()">Generate coaching insight&nbsp; →</button><div id="error" class="error"></div>
+<div class="notice"><b>Prototype limitation:</b> This demo uses the deterministic Python rules engine, not an LLM. It does not interpret arbitrary natural-language questions. The question is shown as the coach's prompt; recommendations are generated from the selected synthetic history.</div>
+</section>
+<section class="right">
+<div class="panel empty" id="empty"><div><div class="symbol">✦</div><h2>Ready when you are</h2><p>Generate an insight to see the evidence-based next-session focus, confidence trend, check-in guidance and season summary.</p></div></div>
+<div id="results" class="hidden">
+<section class="panel answer"><div class="answerhead"><div class="eyebrow">Alex AI response</div><span class="status" id="reviewStatus">PENDING COACH APPROVAL</span></div><h2 id="answerTitle">Recommended next-session focus</h2><p id="questionEcho"></p><div class="answerbox"><b id="focusName"></b><p id="rationale"></p><p id="drill"></p></div><div class="metrics"><div class="metric"><b id="trend">—</b><span>Confidence trend</span></div><div class="metric"><b id="attendance">—</b><span>Attendance rate</span></div><div class="metric"><b id="sessions">—</b><span>Sessions analysed</span></div></div><div class="actions"><button class="secondary" onclick="review('APPROVE')">Approve recommendation</button><button class="danger" onclick="review('REJECT')">Reject recommendation</button></div><p class="small" id="reviewMessage"></p></section>
+<div><h2 class="sectiontitle">Four coaching modes</h2><p class="hint">Outputs from the Stream 3 rules baseline.</p><div class="modes" id="modes"></div></div>
+<section class="panel audit"><details><summary>View audit trail</summary><pre id="auditData">Generate a recommendation to view audit events.</pre></details></section>
+</div>
+</section></div>
+<div class="footer">Alex AI · SHOT Clubhouse × UEL · Synthetic data only · Human coach approval required</div>
+</main>
+<script>
+let currentRecId=null; let currentCoachId='coach-demo0001';
+const $=id=>document.getElementById(id);
+async function api(path, options = {}) {
+    const r = await fetch(`http://127.0.0.1:8000${path}`, {
+        ...options,
+        headers: {
+            'Content-Type': 'application/json',
+            ...(options.headers || {})
+        }
+    });
+
+    const data = await r.json().catch(() => ({
+        detail: r.statusText
+    }));
+
+    if (!r.ok) {
+        throw new Error(data.detail || `Request failed (${r.status})`);
+    }
+
+    return data;
+}
+async function checkHealth(){try{const h=await api('/api/v1/health');$('apiState').textContent=h.status==='ok'?'API CONNECTED · ENGINE '+(h.stream3_engine?'READY':'OFFLINE'):'API STATUS';}catch(e){$('apiState').textContent='API NOT CONNECTED';$('error').textContent='Start the FastAPI server using the instructions in README.md. '+e.message;}}
+function nice(s){return (s||'').replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase())}
+async function askAlex(){const btn=$('askBtn');btn.disabled=true;$('error').textContent='';$('reviewMessage').textContent='';try{const scenario=$('scenario').value;const bundle=await api(`/api/v1/sessions/demo-session-001/recommendations?coach_id=${encodeURIComponent(currentCoachId)}&scenario=${encodeURIComponent(scenario)}`,{method:'POST'});currentRecId=bundle.requestId;render(bundle,$('question').value);await loadAudit();}catch(e){$('error').textContent=e.message;}finally{btn.disabled=false;}}
+function render(b,q){$('empty').classList.add('hidden');$('results').classList.remove('hidden');const a=b.mode1,c=b.mode2,d=b.mode3,s=b.mode4;$('reviewStatus').textContent=nice(b.reviewStatus);$('questionEcho').textContent='Coach asked: “'+q+'”';$('focusName').textContent=nice(a.recommendedPillar)+' — '+a.skillFocus;$('rationale').textContent=a.rationale;$('drill').textContent='Suggested activity: '+a.suggestedDrill;$('trend').textContent=nice(c.confidenceTrend||'Not available');$('attendance').textContent=Math.round((s.attendanceRate||0)*100)+'%';$('sessions').textContent=s.totalSessions;$('modes').innerHTML='';const items=[['MODE 1 · NEXT SESSION FOCUS',a.skillFocus,a.rationale,'Evidence sessions: '+(a.evidenceSessionIds||[]).join(', ')],['MODE 2 · SESSION PLANNING',nice(c.confidenceTrend),c.planningRecommendation+' — '+c.sessionGuidance,'Confidence change: '+c.confidenceDelta],['MODE 3 · CONFIDENCE CHECK-IN',d.divergenceDetected?'Potential divergence detected':'No divergence flagged',d.coachingCue+' '+d.checkInQuestion,'Limitations: '+d.limitations],['MODE 4 · SEASON SUMMARY',s.totalSessions+' sessions · '+Math.round(s.attendanceRate*100)+'% attendance',s.developmentNarrative,'Focus pillar: '+nice(s.keyFocusPillar?.pillar)]];for(const [k,t,p,small] of items){const el=document.createElement('article');el.className='card';for(const [tag,txt,cls] of [['div',k,'kicker'],['h3',t,''],['p',p,''],['p',small,'small']]){const n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;el.append(n)}$('modes').append(el)}}
+async function review(action){if(!currentRecId)return;try{const body={action,coachId:currentCoachId};const r=await api(`/api/v1/recommendations/${currentRecId}/review`,{method:'POST',body:JSON.stringify(body)});$('reviewStatus').textContent=nice(r.newStatus);$('reviewMessage').textContent='Review recorded at '+r.reviewedAt+'. This recommendation is now finalised.';document.querySelectorAll('.actions button').forEach(b=>b.disabled=true);await loadAudit();}catch(e){$('reviewMessage').textContent=e.message;}}
+async function loadAudit(){try{const rows=await api('/api/v1/audit-log?limit=20');$('auditData').textContent=JSON.stringify(rows,null,2);}catch(e){$('auditData').textContent=e.message;}}
+checkHealth();
+</script></body></html>

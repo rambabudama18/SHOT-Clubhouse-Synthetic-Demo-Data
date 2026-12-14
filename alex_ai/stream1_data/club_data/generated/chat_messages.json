@@ -1,0 +1,130 @@
+[
+    {
+        "message_id": "chat_001_01_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "coach_001",
+        "message": "Training reminder: please arrive on time.",
+        "week": 1
+    },
+    {
+        "message_id": "chat_001_01_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "player_002",
+        "message": "Thanks coach, see you at training!",
+        "week": 1
+    },
+    {
+        "message_id": "chat_002_01_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "coach_002",
+        "message": "Training reminder: please arrive on time.",
+        "week": 1
+    },
+    {
+        "message_id": "chat_002_01_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "player_009",
+        "message": "Thanks coach, see you at training!",
+        "week": 1
+    },
+    {
+        "message_id": "chat_001_02_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "coach_001",
+        "message": "Training reminder: please arrive on time.",
+        "week": 2
+    },
+    {
+        "message_id": "chat_001_02_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "player_002",
+        "message": "Thanks coach, see you at training!",
+        "week": 2
+    },
+    {
+        "message_id": "chat_002_02_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "coach_002",
+        "message": "Training reminder: please arrive on time.",
+        "week": 2
+    },
+    {
+        "message_id": "chat_002_02_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "player_009",
+        "message": "Thanks coach, see you at training!",
+        "week": 2
+    },
+    {
+        "message_id": "chat_001_03_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "coach_001",
+        "message": "Training reminder: please arrive on time.",
+        "week": 3
+    },
+    {
+        "message_id": "chat_001_03_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "player_002",
+        "message": "Thanks coach, see you at training!",
+        "week": 3
+    },
+    {
+        "message_id": "chat_002_03_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "coach_002",
+        "message": "Training reminder: please arrive on time.",
+        "week": 3
+    },
+    {
+        "message_id": "chat_002_03_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "player_009",
+        "message": "Thanks coach, see you at training!",
+        "week": 3
+    },
+    {
+        "message_id": "chat_001_04_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "coach_001",
+        "message": "Training reminder: please arrive on time.",
+        "week": 4
+    },
+    {
+        "message_id": "chat_001_04_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "author_id": "player_002",
+        "message": "Thanks coach, see you at training!",
+        "week": 4
+    },
+    {
+        "message_id": "chat_002_04_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "coach_002",
+        "message": "Training reminder: please arrive on time.",
+        "week": 4
+    },
+    {
+        "message_id": "chat_002_04_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "author_id": "player_009",
+        "message": "Thanks coach, see you at training!",
+        "week": 4
+    }
+]

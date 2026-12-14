@@ -1,0 +1,898 @@
+[
+    {
+        "attendance_id": "attendance_event_001_001_player_001",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_001_player_002",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_001_player_003",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_001_player_004",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_001_player_005",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_001_player_006",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_001_player_007",
+        "event_id": "event_001_001",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_001",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_002",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_003",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_004",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_005",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_006",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_002_player_007",
+        "event_id": "event_001_002",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_008",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_009",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_010",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_011",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "late",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_012",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_013",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_001_player_014",
+        "event_id": "event_002_001",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_008",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_009",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_010",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_011",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_012",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_013",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "late",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_002_player_014",
+        "event_id": "event_002_002",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_001",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_002",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "late",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_003",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_004",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_005",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_006",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_003_player_007",
+        "event_id": "event_001_003",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_001",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_002",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_003",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_004",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_005",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_006",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_004_player_007",
+        "event_id": "event_001_004",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_008",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_009",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_010",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_011",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_012",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_013",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_003_player_014",
+        "event_id": "event_002_003",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_008",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "late",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_009",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_010",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_011",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_012",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_013",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_004_player_014",
+        "event_id": "event_002_004",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_001",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_002",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "late",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_003",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_004",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_005",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_006",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_005_player_007",
+        "event_id": "event_001_005",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_001",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_002",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_003",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_004",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_005",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_006",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_006_player_007",
+        "event_id": "event_001_006",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_008",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_009",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_010",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_011",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_012",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "late",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_013",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_005_player_014",
+        "event_id": "event_002_005",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_008",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_009",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_010",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_011",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_012",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_013",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_006_player_014",
+        "event_id": "event_002_006",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_001",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_002",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_003",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "late",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_004",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_005",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_006",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_007_player_007",
+        "event_id": "event_001_007",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_001",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_001",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_002",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_002",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_003",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_003",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_004",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_004",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_005",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_005",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_006",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_006",
+        "status": "absent",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_001_008_player_007",
+        "event_id": "event_001_008",
+        "team_id": "team_001",
+        "player_id": "player_007",
+        "status": "present",
+        "recorded_by": "coach_001"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_008",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_009",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_010",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_011",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_012",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_013",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_007_player_014",
+        "event_id": "event_002_007",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_008",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_008",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_009",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_009",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_010",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_010",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_011",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_011",
+        "status": "absent",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_012",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_012",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_013",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_013",
+        "status": "present",
+        "recorded_by": "coach_002"
+    },
+    {
+        "attendance_id": "attendance_event_002_008_player_014",
+        "event_id": "event_002_008",
+        "team_id": "team_002",
+        "player_id": "player_014",
+        "status": "present",
+        "recorded_by": "coach_002"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "announcement_id": "announcement_001_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "created_by": "coach_001",
+        "title": "Week 1 Club Update",
+        "message": "Welcome to week 1. Please check training schedules and attendance.",
+        "created_date": "2026-11-09",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_002_01",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "created_by": "coach_002",
+        "title": "Week 1 Club Update",
+        "message": "Welcome to week 1. Please check training schedules and attendance.",
+        "created_date": "2026-11-09",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_001_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "created_by": "coach_001",
+        "title": "Week 2 Club Update",
+        "message": "Welcome to week 2. Please check training schedules and attendance.",
+        "created_date": "2026-11-16",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_002_02",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "created_by": "coach_002",
+        "title": "Week 2 Club Update",
+        "message": "Welcome to week 2. Please check training schedules and attendance.",
+        "created_date": "2026-11-16",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_001_03",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "created_by": "coach_001",
+        "title": "Week 3 Club Update",
+        "message": "Welcome to week 3. Please check training schedules and attendance.",
+        "created_date": "2026-11-23",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_002_03",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "created_by": "coach_002",
+        "title": "Week 3 Club Update",
+        "message": "Welcome to week 3. Please check training schedules and attendance.",
+        "created_date": "2026-11-23",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_001_04",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "created_by": "coach_001",
+        "title": "Week 4 Club Update",
+        "message": "Welcome to week 4. Please check training schedules and attendance.",
+        "created_date": "2026-11-30",
+        "visibility": "team_members"
+    },
+    {
+        "announcement_id": "announcement_002_04",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "created_by": "coach_002",
+        "title": "Week 4 Club Update",
+        "message": "Welcome to week 4. Please check training schedules and attendance.",
+        "created_date": "2026-11-30",
+        "visibility": "team_members"
+    }
+]

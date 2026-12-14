@@ -1,0 +1,162 @@
+[
+    {
+        "event_id": "event_001_001",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-09",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_002",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-11-12",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_001",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-09",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_002",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-11-12",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_003",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-16",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_004",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-11-19",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_003",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-16",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_004",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-11-19",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_005",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-23",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_006",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-11-26",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_005",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-23",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_006",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-11-26",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_007",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-30",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_001_008",
+        "club_id": "club_demo_001",
+        "team_id": "team_001",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-12-03",
+        "created_by": "coach_001",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_007",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Weekly Training",
+        "event_type": "training",
+        "event_date": "2026-11-30",
+        "created_by": "coach_002",
+        "status": "completed"
+    },
+    {
+        "event_id": "event_002_008",
+        "club_id": "club_demo_001",
+        "team_id": "team_002",
+        "title": "Skills Development",
+        "event_type": "training",
+        "event_date": "2026-12-03",
+        "created_by": "coach_002",
+        "status": "completed"
+    }
+]

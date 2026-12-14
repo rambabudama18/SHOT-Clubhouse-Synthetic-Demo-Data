@@ -1,0 +1,14 @@
+[
+    {
+        "team_id": "team_001",
+        "club_id": "club_demo_001",
+        "name": "North Stars",
+        "age_group": "Under 15"
+    },
+    {
+        "team_id": "team_002",
+        "club_id": "club_demo_001",
+        "name": "South Eagles",
+        "age_group": "Under 15"
+    }
+]
